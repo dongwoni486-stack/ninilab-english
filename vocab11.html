@@ -3,78 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>니니랩 English 듣기</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
-<script>// 니니랩 English · 미국 학교 생존 회화 / Unit 11 Asking for Help · 단어 익히기 + 단어 테스트
-const KID = 'Mina';
-const big = s => '<span class="en say" style="font-size:15px;font-weight:800">' + s + '</span>';
-window.BOOK = {
-  subject: 'english',
-  brand: ['니니', '랩', 'English'],
-  series: '니니랩 English · 미국 학교 첫걸음',
-  gradeLabel: '미국 초등학교 적응 회화',
-  unitNo: '11', unitTitle: 'Asking for Help', startPage: 1,
-  tip: '부모님께: 하루에 3~4개씩 단어를 소리 내어 읽고, 예문 속 상황(길 묻기, 다시 말해 달라고 하기 등)을 몸짓으로 흉내 내며 익히게 해 주세요.',
-  pages: [
-    [
-      { type: 'section', tag: 'Words', title: 'Unit 11 단어 익히기' },
-      { type: 'listen' },
-      { type: 'phrases', items: [
-        { en: 'lost and found', ko: '분실물 보관함', note: 'Check the lost and found. (분실물함 확인해요)' },
-        { en: 'hallway', ko: '복도', note: 'No running in the hallway. (복도에서 뛰지 마요)' },
-        { en: 'office', ko: '학교 사무실(행정실)', note: 'Go to the office for help. (도움이 필요하면 사무실로 가요)' },
-        { en: 'lost', ko: '잃어버렸다 (lose의 과거형)', note: 'I lost my library book. (도서관 책을 잃어버렸어요)' },
-        { en: 'forgot', ko: '깜빡 잊었다 (forget의 과거형)', note: 'I forgot my homework. (숙제를 깜빡했어요)' },
-        { en: 'upstairs', ko: '위층(에)', note: 'The library is upstairs. (도서관은 위층이에요)' },
-        { en: 'across from', ko: '~의 맞은편에', note: "It's across from the gym. (체육관 맞은편이에요)" },
-        { en: 'next to', ko: '~의 옆에', note: 'It\'s next to the library. (도서관 옆이에요)' },
-        { en: 'directions', ko: '(문제의) 지시문, 설명', note: 'Read the directions first. (지시문 먼저 읽어요)' },
-        { en: 'understand', ko: '이해하다', note: 'I don\'t understand. (이해가 안 돼요)' },
-        { en: 'explain', ko: '설명하다', note: 'Can you explain it again? (다시 설명해 줄래요?)' },
-        { en: 'repeat', ko: '다시 말하다, 반복하다', note: 'Can you repeat that, please? (다시 말해 줄래요?)' }
-      ] }
-    ],
-    [
-      { type: 'section', tag: 'Check', title: '단어 테스트' },
-      { type: 'grid', items: [
-        { label: 'Word 1', level: '하', question: '단어의 뜻을 고르세요.<br><span class="en" style="font-size:15px;font-weight:800">office</span>',
-          choices: ['학교 사무실(행정실)', '체육관', '도서관'], answer: '①', lines: 0,
-          sol: { idea: '학교의 office는 교장 선생님과 직원들이 일하는 사무실이에요. 길을 잃거나 도움이 필요할 때 가는 곳이에요.',
-            steps: ['office = 사무실', '학교 사무실 = 도움을 받을 수 있는 곳'],
-            mistake: '체육관은 gym, 도서관은 library예요. 도움이 필요하면 먼저 office를 떠올려요.' } },
-        { label: 'Word 2', level: '하', question: '단어의 뜻을 고르세요.<br>' + big('directions'),
-          choices: ['정답', '(문제의) 지시문', '놀이 시간'], answer: '②', lines: 0,
-          sol: { idea: 'direction은 "방향"이에요. 문제를 어느 방향으로 풀지 알려 주는 글이라서 수업에서는 "지시문"이에요.',
-            steps: ['direction = 방향', 'directions = 어떻게 하라는 설명(지시문)', 'Read the directions. = 지시문을 읽어요.'],
-            mistake: '정답은 answer, (바깥) 놀이 시간은 recess예요.' } },
-        { label: 'Word 3', level: '중', question: '뜻에 맞게 단어를 쓰세요.<br><span class="en" style="font-size:15px;font-weight:800">h _ _ _ _ _ _</span> (복도)', lines: 1, answer: 'hallway',
-          sol: { idea: 'hall(넓은 공간) + way(길) = hallway. 교실과 교실을 잇는 "길"이라고 기억해요.',
-            steps: ['hall + way 두 덩어리로 나누기', 'l을 두 번 쓰기: ha-ll-way'],
-            mistake: 'halway처럼 l을 하나만 쓰기 쉬워요. hall은 l이 두 개!' } },
-        { label: 'Word 4', level: '중', question: '뜻에 맞게 단어를 쓰세요.<br><span class="en" style="font-size:15px;font-weight:800">Can you e _ _ _ _ _ _ it again?</span> (설명하다)', lines: 1, answer: 'explain',
-          sol: { idea: 'ex-plain으로 나눠요. plain은 "알기 쉬운"이라서 explain은 "쉽게 풀어 말해 주다"예요.',
-            steps: ['ex + plain 두 덩어리', 'plain의 ai 철자 기억하기'],
-            mistake: 'repeat(다시 말하다)와 헷갈리지 마요. repeat은 똑같이 다시, explain은 이해되게 풀어서 말해요.' } },
-        { label: 'Word 5', level: '중', question: '빈칸에 알맞은 단어를 고르세요.<br>' + big('I ________ my lunch at home.'),
-          choices: ['borrow', 'repeat', 'forgot'], answer: '③', lines: 0,
-          sol: { idea: '점심을 집에 두고 온 건 이미 일어난 일이라서 forget의 과거형 forgot을 써요.',
-            steps: ['at home = 집에 (두고 왔다)', '깜빡 잊었다 = forgot'],
-            mistake: 'forgot(잊었다)와 lost(잃어버렸다)는 달라요. 어디 있는지 알면 forgot, 모르면 lost예요.' } },
-        { label: 'Word 6', level: '중', question: '빈칸에 알맞은 단어를 고르세요.<br>' + big('The art room is ________. Go up the stairs.'),
-          choices: ['across from', 'upstairs', 'hallway'], answer: '②', lines: 0,
-          sol: { idea: 'up(위) + stairs(계단) = upstairs. 계단을 올라가면 있는 곳이에요.',
-            steps: ['Go up the stairs = 계단을 올라가요', '그러니까 위층 = upstairs'],
-            mistake: '아래층은 downstairs예요. up(위)와 down(아래)만 바꾸면 돼요.' } }
-      ] },
-      { type: 'card', label: '문장 만들기', level: '상', title: '', question: '아래 단어 중 2개를 넣어 나만의 문장을 써 보세요.<br><span class="en" style="font-size:15px;font-weight:800">forgot · lost · next to · repeat · understand</span>', lines: 2,
-        answer: "(예) I don't understand. Can you repeat that, please?",
-        sol: { idea: '실제로 교실에서 일어날 상황을 떠올리면 문장이 쉽게 나와요.',
-          steps: ['상황 고르기: 선생님 말을 못 알아들었어요', "무슨 일인지 말하기: I don't understand. (understand)", '부탁하기: Can you repeat that, please? (repeat)'],
-          mistake: 'I forget my pencil.은 지금 일처럼 들려요. 이미 잊은 일은 forgot으로 써요.' } }
-    ]
-  ]
-};
-
-window.BOOK.pages[0].push({ type:'card', label:'따라 쓰기', level:'하', title:'소리 내어 읽으며 두 번씩 써 보기', question:'위 단어 중 4개를 골라, 소리 내어 읽으면서 두 번씩 따라 써 보세요.', lines:4, answer:'(활동)', sol:{ idea:'눈으로만 보는 것보다 소리 내어 읽으면서 손으로 쓰면 소리·철자·뜻이 함께 기억돼요.', steps:['단어를 한 번 듣고(웹 책에서) 따라 말하기','한 글자씩 소리와 맞춰 쓰기','뜻을 가리고 다시 써 보기'] } });
-</script>
+<script>window.BOOK = {"series":"니니랩 English · 미국 학교 첫걸음","unitNo":"11","unitTitle":"Asking for Help","pages":[[{"type":"section","tag":"Words","title":"Unit 11 단어 익히기"},{"type":"phrases","items":[{"en":"lost and found","ko":"분실물 보관함","note":"Check the lost and found. (분실물함 확인해요)"},{"en":"hallway","ko":"복도","note":"No running in the hallway. (복도에서 뛰지 마요)"},{"en":"office","ko":"학교 사무실(front office)","note":"Go to the office for help. (도움이 필요하면 사무실로 가요) front office, main office라고도 해요."},{"en":"lost","ko":"잃어버렸다 (lose의 과거형)","note":"I lost my library book. (도서관 책을 잃어버렸어요)"},{"en":"forgot","ko":"깜빡 잊었다 (forget의 과거형)","note":"I forgot my homework. (숙제를 깜빡했어요)"},{"en":"upstairs","ko":"위층(에)","note":"The library is upstairs. (도서관은 위층이에요)"},{"en":"across from","ko":"~의 맞은편에","note":"It's across from the gym. (체육관 맞은편이에요)"},{"en":"next to","ko":"~의 옆에","note":"It's next to the library. (도서관 옆이에요)"},{"en":"directions","ko":"(문제의) 지시문, 설명","note":"Read the directions first. (지시문 먼저 읽어요)"},{"en":"understand","ko":"이해하다","note":"I don't understand. (이해가 안 돼요)"},{"en":"explain","ko":"설명하다","note":"Can you explain it again? (다시 설명해 줄래요?)"},{"en":"repeat","ko":"다시 말하다, 반복하다","note":"Can you repeat that, please? (다시 말해 줄래요?)"}]}]]};</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 :root{--main:#22a06b;--sub:#d9f5e6;--ink:#16352a}

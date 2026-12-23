@@ -3,78 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>니니랩 English 듣기</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
-<script>// 니니랩 English · 미국 학교 첫걸음 / Unit 5 Recess & Making Friends · 단어 익히기 + 단어 테스트
-const KID = 'Mina';
-const big = s => '<span class="en say" style="font-size:15px;font-weight:800">' + s + '</span>';
-window.BOOK = {
-  subject: 'english',
-  brand: ['니니', '랩', 'English'],
-  series: '니니랩 English · 미국 학교 첫걸음',
-  gradeLabel: '미국 초등학교 적응 회화',
-  unitNo: '05', unitTitle: 'Recess & Making Friends', startPage: 1,
-  tip: '부모님께: 하루 3~4개씩 단어를 소리 내어 읽고, 놀이터나 집에서 그 단어를 직접 몸으로 해 보면(줄 서기, 번갈아 하기 등) 훨씬 오래 기억해요.',
-  pages: [
-    [
-      { type: 'section', tag: 'Words', title: 'Unit 05 단어 익히기' },
-      { type: 'listen' },
-      { type: 'phrases', items: [
-        { en: 'recess', ko: '(바깥) 놀이 시간', note: 'We play outside at recess. (놀이 시간에 밖에서 놀아요)' },
-        { en: 'playground', ko: '운동장, 놀이터', note: 'Let\'s run to the playground! (운동장으로 뛰어가자!)' },
-        { en: 'monkey bars', ko: '구름사다리', note: 'I can cross the monkey bars. (구름사다리를 건널 수 있어)' },
-        { en: 'kickball', ko: '킥볼(발야구)', note: 'We play kickball at recess. (놀이 시간에 킥볼을 해요.)' },
-        { en: 'share', ko: '나눠 쓰다, 같이 쓰다', note: KID + ' shares the ball. (' + KID + '가 공을 같이 써요)' },
-        { en: 'take turns', ko: '번갈아 하다', note: 'Let\'s take turns on the slide. (미끄럼틀 번갈아 타자)' },
-        { en: 'swing', ko: '그네', note: 'Let\'s go on the swing! (그네 타러 가자!)' },
-        { en: 'partner', ko: '짝, 파트너', note: 'Can you be my partner? (내 짝 해 줄래?)' },
-        { en: 'slide', ko: '미끄럼틀', note: 'I go down the slide. (미끄럼틀을 타고 내려가요.)' },
-        { en: 'jump rope', ko: '줄넘기', note: 'We jump rope at recess. (놀이 시간에 줄넘기를 해요.)' },
-        { en: 'dodgeball', ko: '피구', note: 'Let\'s play dodgeball! (피구하자!)' },
-        { en: 'hopscotch', ko: '사방치기', note: 'I play hopscotch. (사방치기를 해요.)' }
-      ] }
-    ],
-    [
-      { type: 'section', tag: 'Check', title: '단어 테스트' },
-      { type: 'grid', items: [
-        { label: 'Word 1', level: '하', question: '이 단어의 뜻을 고르세요.<br>' + big('recess'),
-          choices: ['(바깥) 놀이 시간', '숙제', '점심 메뉴'], answer: '①', lines: 0,
-          sol: { idea: 'recess는 수업에서 잠깐 "물러나" 운동장에서 노는 시간이에요. 한국의 수업 사이 10분과 달리, 보통 하루 한 번 20~30분쯤이에요(학교마다 달라요).',
-            steps: ['re- = 뒤로, 물러나다', '수업에서 물러나 밖에서 놀기 = 놀이 시간', '→ ① (바깥) 놀이 시간'],
-            mistake: '점심 메뉴는 lunch menu, 숙제는 homework예요. recess와 헷갈리지 않게 해요.' } },
-        { label: 'Word 2', level: '하', question: '이 단어의 뜻을 고르세요.<br><span class="en" style="font-size:15px;font-weight:800">dodgeball</span>',
-          choices: ['킥볼', '피구', '줄넘기'], answer: '②', lines: 0,
-          sol: { idea: 'dodge는 "피하다"예요. 날아오는 공을 피하는 놀이라서 피구예요.',
-            steps: ['dodge = 피하다', 'ball = 공', '→ 공을 피하는 놀이 = 피구'],
-            mistake: '킥볼(kickball)은 공을 차는 놀이이고, 줄넘기는 jump rope예요.' } },
-        { label: 'Word 3', level: '중', question: '빈칸에 알맞은 철자를 쓰세요. (운동장, 놀이터)<br><span class="en" style="font-size:15px;font-weight:800">play _ _ _ _ _ _</span>', lines: 1, answer: 'ground',
-          sol: { idea: 'play(놀다) + ground(땅) = 노는 땅, 운동장이에요. 두 단어를 붙인 말이에요.',
-            steps: ['play = 놀다', 'ground = 땅, 바닥', '→ playground'],
-            mistake: 'ground의 ou를 o 하나로 쓰지 않게 해요. "그라운드"의 "라우" 소리 = ou!' } },
-        { label: 'Word 4', level: '중', question: '빈칸을 채워 단어 전체를 쓰세요. (짝, 파트너)<br><span class="en" style="font-size:15px;font-weight:800">p a _ _ n e r</span>', lines: 1, answer: 'partner',
-          sol: { idea: 'partner 안에는 part(부분, 한쪽)가 들어 있어요. 나와 함께 한쪽씩 맡는 사람이 partner예요.',
-            steps: ['빈칸에 들어갈 글자: r, t', 'p-a-r-t-n-e-r', '→ partner'],
-            mistake: '한국어 "파트너"처럼 -ner를 -na로 쓰지 않아요. 끝은 꼭 -er!' } },
-        { label: 'Word 5', level: '중', question: '빈칸에 알맞은 단어를 고르세요.<br>' + big('We have only one ball. Let\'s ______ it.'),
-          choices: ['share', 'swing', 'slide'], answer: '①', lines: 0,
-          sol: { idea: '공이 하나뿐이니 친구와 "같이 써야" 해요. 같이 쓰다 = share.',
-            steps: ['only one ball = 공이 하나뿐', '같이 쓰자 = Let\'s share it.', '→ ① share'],
-            mistake: 'share(같이 쓰다)와 take turns(번갈아 하다)는 비슷하지만 달라요. 그네처럼 한 명씩 타는 건 take turns예요.' } },
-        { label: 'Word 6', level: '중', question: '빈칸에 알맞은 단어를 고르세요.<br><span class="en" style="font-size:15px;font-weight:800">Hold the chains and go back and forth. Let\'s go on the ______.</span>',
-          choices: ['slide', 'swing', 'hopscotch'], answer: '②', lines: 0,
-          sol: { idea: '사슬을 잡고 앞뒤로 흔들리는 놀이기구는 그네, swing이에요. swing은 "흔들다"라는 뜻도 있어요.',
-            steps: ['go back and forth = 앞뒤로 움직여요', 'chains(사슬)를 잡는 놀이기구', '→ swing'],
-            mistake: 'slide는 위에서 아래로 미끄러져 내려오는 미끄럼틀, hopscotch는 땅에 그려 놓고 뛰는 놀이예요.' } }
-      ] },
-      { type: 'card', label: '문장 만들기', level: '상', title: '', question: '아래 두 단어를 모두 넣어 나만의 문장을 써 보세요.<br>' + big('take turns · playground'), lines: 2,
-        answer: '(예) We take turns on the swings at the playground.',
-        sol: { idea: '어디서(playground) 무엇을 번갈아 하는지(take turns) 생각하면 문장이 쉽게 만들어져요.',
-          steps: ['누가: We / My friend and I', '무엇을: take turns on the swings / slide', '어디서: at the playground'],
-          mistake: 'take turns의 s를 빼먹지 않게 해요. "번갈아"는 여러 번의 차례라서 turns예요.' } }
-    ]
-  ]
-};
-
-window.BOOK.pages[0].push({ type:'card', label:'따라 쓰기', level:'하', title:'소리 내어 읽으며 두 번씩 써 보기', question:'위 단어 중 4개를 골라, 소리 내어 읽으면서 두 번씩 따라 써 보세요.', lines:4, answer:'(활동)', sol:{ idea:'눈으로만 보는 것보다 소리 내어 읽으면서 손으로 쓰면 소리·철자·뜻이 함께 기억돼요.', steps:['단어를 한 번 듣고(웹 책에서) 따라 말하기','한 글자씩 소리와 맞춰 쓰기','뜻을 가리고 다시 써 보기'] } });
-</script>
+<script>window.BOOK = {"series":"니니랩 English · 미국 학교 첫걸음","unitNo":"05","unitTitle":"Recess & Making Friends","pages":[[{"type":"section","tag":"Words","title":"Unit 05 단어 익히기"},{"type":"phrases","items":[{"en":"recess","ko":"(바깥) 놀이 시간","note":"We play outside at recess. (놀이 시간에 밖에서 놀아요)"},{"en":"playground","ko":"운동장, 놀이터","note":"Let's run to the playground! (운동장으로 뛰어가자!)"},{"en":"monkey bars","ko":"구름사다리","note":"I can cross the monkey bars. (구름사다리를 건널 수 있어)"},{"en":"kickball","ko":"킥볼(발야구)","note":"We play kickball at recess. (놀이 시간에 킥볼을 해요.)"},{"en":"share","ko":"나눠 쓰다, 같이 쓰다","note":"Mina shares the ball. (Mina가 공을 같이 써요)"},{"en":"take turns","ko":"번갈아 하다","note":"Let's take turns on the slide. (미끄럼틀 번갈아 타자)"},{"en":"swing","ko":"그네","note":"Let's go on the swings! (그네 타러 가자!)"},{"en":"partner","ko":"짝, 파트너","note":"Can you be my partner? (내 짝 해 줄래?)"},{"en":"slide","ko":"미끄럼틀","note":"I go down the slide. (미끄럼틀을 타고 내려가요.)"},{"en":"jump rope","ko":"줄넘기","note":"We jump rope at recess. (놀이 시간에 줄넘기를 해요.)"},{"en":"dodgeball","ko":"피구","note":"Let's play dodgeball! (피구하자!)"},{"en":"hopscotch","ko":"사방치기","note":"I play hopscotch. (사방치기를 해요.)"}]}]]};</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 :root{--main:#22a06b;--sub:#d9f5e6;--ink:#16352a}

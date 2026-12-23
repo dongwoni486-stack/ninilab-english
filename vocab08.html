@@ -3,76 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>니니랩 English 듣기</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
-<script>// 니니랩 English · 미국 학교 첫걸음 / Unit 08 Art, Music & P.E. — 단어 익히기 + 단어 테스트
-const KID = 'Mina';
-window.BOOK = {
-  subject: 'english',
-  brand: ['니니', '랩', 'English'],
-  series: '니니랩 English · 미국 학교 첫걸음',
-  gradeLabel: '미국 초등학교 적응 회화',
-  unitNo: '08', unitTitle: 'Art, Music & P.E.', startPage: 1,
-  tip: '부모님께: 단어를 말할 때 동작을 함께 해 주세요(호루라기 부는 시늉, 스트레칭, 동그라미 그리기). 몸으로 익힌 단어가 교실에서 가장 빨리 떠올라요.',
-  pages: [
-    [
-      { type: 'section', tag: 'Words', title: 'Unit 08 단어 익히기' },
-      { type: 'listen' },
-      { type: 'phrases', items: [
-        { en: 'gym', ko: '체육관', note: 'We have P.E. in the gym. (체육관에서 체육해요)' },
-        { en: 'whistle', ko: '호루라기', note: 'Stop at the whistle. (호루라기 불면 멈춰요)' },
-        { en: 'stretch', ko: '스트레칭하다', note: 'Stretch your arms. (팔을 쭉 펴요)' },
-        { en: 'paintbrush', ko: '붓', note: 'Wash your paintbrush. (붓을 씻어요)' },
-        { en: 'instrument', ko: '악기', note: 'The drum is an instrument. (북은 악기예요)' },
-        { en: 'beat', ko: '박자', note: 'Clap to the beat. (박자에 맞춰 손뼉 쳐요)' },
-        { en: 'color in', ko: '색칠하다', note: 'Color in the circle. (동그라미를 색칠해요)' },
-        { en: 'scissors', ko: '가위', note: KID + ' cuts with scissors. (' + KID + '가 가위로 잘라요)' },
-        { en: 'clay', ko: '점토', note: 'We make a bowl with clay. (점토로 그릇을 만들어요)' },
-        { en: 'sketch', ko: '스케치하다, 밑그림 그리다', note: 'Sketch a dog first. (먼저 강아지를 스케치해요)' },
-        { en: 'team', ko: '팀', note: 'Our team wins! (우리 팀이 이겨요)' },
-        { en: 'melody', ko: '멜로디, 선율', note: 'I like this melody. (이 멜로디가 좋아요)' } ] }
-    ],
-    [
-      { type: 'section', tag: 'Check', title: '단어 테스트' },
-      { type: 'grid', items: [
-        { label: 'Word 1', level: '하', question: '알맞은 뜻을 고르세요.<br><span class="en say" style="font-size:15px;font-weight:800">whistle</span>',
-          choices: ['호루라기', '악기', '체육관'], answer: '①', lines: 0,
-          sol: { idea: '한국어로도 "휘슬"이라고 해요. 축구 심판이 "삑!" 하고 부는 바로 그거예요!',
-            steps: ['whistle 소리 = "휘슬"', '체육 선생님이 "삑!" 부는 물건 → 호루라기'],
-            mistake: 'instrument(악기)와 헷갈리지 마세요. whistle은 신호를 주는 도구예요.' } },
-        { label: 'Word 2', level: '하', question: '알맞은 뜻을 고르세요.<br><span class="en say" style="font-size:15px;font-weight:800">paintbrush</span>',
-          choices: ['가위', '붓', '점토'], answer: '②', lines: 0,
-          sol: { idea: 'paint(물감) + brush(솔) = 물감을 묻혀 그리는 솔, 붓이에요.',
-            steps: ['paint = 물감, 칠하다', 'brush = 솔', '→ 붓'],
-            mistake: '가위는 scissors, 점토는 clay예요. 물감을 묻히는 도구가 paintbrush예요.' } },
-        { label: 'Word 3', level: '중', question: '뜻을 보고 철자를 쓰세요.<br>체육관 = <span class="en" style="font-size:15px;font-weight:800">g _ _</span>', lines: 1, answer: 'gym',
-          sol: { idea: '소리는 "짐"인데 철자는 g-y-m이에요. y가 "이" 소리를 내요.',
-            steps: ['g로 시작해요', '"이" 소리는 y', '마지막 m → gym'],
-            mistake: '소리만 듣고 jim으로 쓰기 쉬워요. Jim은 사람 이름이에요!' } },
-        { label: 'Word 4', level: '중', question: '뜻을 보고 철자를 쓰세요.<br>스트레칭하다 = <span class="en" style="font-size:15px;font-weight:800">s _ _ _ _ _ _</span>', lines: 1, answer: 'stretch',
-          sol: { idea: '한국어 "스트레칭"에서 -ing를 빼면 stretch예요.',
-            steps: ['s-t-r 소리 "스트르"', 'e "에"', '끝소리 "치"는 tch → stretch'],
-            mistake: '끝을 ch만 쓰기 쉬워요. stretch는 t가 들어간 tch예요.' } },
-        { label: 'Word 5', level: '중', question: '빈칸에 알맞은 단어를 고르세요.<br><span class="en" style="font-size:15px;font-weight:800">First, ______ a dog with a pencil.</span>',
-          choices: ['sketch', 'whistle', 'melody'], answer: '①', lines: 0,
-          sol: { idea: 'sketch는 연필로 가볍게 밑그림을 그리는 거예요. 명사로 "스케치(밑그림)"도 돼요.',
-            steps: ['with a pencil = 연필로', '밑그림을 그리다 = sketch'],
-            mistake: 'whistle은 호루라기, melody는 멜로디예요. 그림을 그리는 동작이 아니에요.' } },
-        { label: 'Word 6', level: '중', question: '빈칸에 알맞은 단어를 고르세요.<br><span class="en" style="font-size:15px;font-weight:800">Our ______ plays soccer in the gym.</span>',
-          choices: ['beat', 'team', 'scissors'], answer: '②', lines: 0,
-          sol: { idea: 'team은 같은 편 사람들의 모임, 팀이에요. 한국어 "팀"과 소리도 같아요.',
-            steps: ['plays soccer = 축구를 해요', '함께 경기하는 사람들 → team'],
-            mistake: 'beat(박자), scissors(가위)는 경기를 하는 사람들이 아니에요.' } }
-      ] },
-      { type: 'card', label: '문장 만들기', level: '상', title: '', question: '아래 단어 중 2개를 넣어 나만의 문장을 써 보세요.<br><span class="en" style="font-size:15px;font-weight:800">gym · instrument · team · paintbrush · clay</span>', lines: 2,
-        answer: '(예) My team plays in the gym. / I use a paintbrush and clay in art class.',
-        sol: { idea: '단어를 내 생활에 넣으면 훨씬 오래 기억돼요.',
-          steps: ['단어 2개 고르기 (예: team, gym)', '누가 + 무엇을 하는지 정하기', 'My team plays in the gym.처럼 짧게 쓰기'],
-          mistake: 'instrument 앞에는 an을 써요: an instrument (모음 i로 시작해서 a가 아니라 an).' } }
-    ]
-  ]
-};
-
-window.BOOK.pages[0].push({ type:'card', label:'따라 쓰기', level:'하', title:'소리 내어 읽으며 두 번씩 써 보기', question:'위 단어 중 4개를 골라, 소리 내어 읽으면서 두 번씩 따라 써 보세요.', lines:4, answer:'(활동)', sol:{ idea:'눈으로만 보는 것보다 소리 내어 읽으면서 손으로 쓰면 소리·철자·뜻이 함께 기억돼요.', steps:['단어를 한 번 듣고(웹 책에서) 따라 말하기','한 글자씩 소리와 맞춰 쓰기','뜻을 가리고 다시 써 보기'] } });
-</script>
+<script>window.BOOK = {"series":"니니랩 English · 미국 학교 첫걸음","unitNo":"08","unitTitle":"Art, Music & P.E.","pages":[[{"type":"section","tag":"Words","title":"Unit 08 단어 익히기"},{"type":"phrases","items":[{"en":"gym","ko":"체육관","note":"We have P.E. in the gym. (체육관에서 체육해요)"},{"en":"whistle","ko":"호루라기","note":"Stop at the whistle. (호루라기 불면 멈춰요)"},{"en":"stretch","ko":"스트레칭하다","note":"Stretch your arms. (팔을 쭉 펴요)"},{"en":"paintbrush","ko":"붓","note":"Wash your paintbrush. (붓을 씻어요)"},{"en":"instrument","ko":"악기","note":"The drum is an instrument. (북은 악기예요)"},{"en":"beat","ko":"박자","note":"Clap to the beat. (박자에 맞춰 손뼉 쳐요)"},{"en":"color in","ko":"색칠하다","note":"Color in the circle. (동그라미를 색칠해요)"},{"en":"scissors","ko":"가위","note":"Mina cuts with scissors. (Mina가 가위로 잘라요)"},{"en":"clay","ko":"점토","note":"We make a bowl out of clay. (점토로 그릇을 만들어요)"},{"en":"sketch","ko":"스케치하다, 밑그림 그리다","note":"Sketch a dog first. (먼저 강아지를 스케치해요)"},{"en":"team","ko":"팀","note":"Our team wins! (우리 팀이 이겨요)"},{"en":"melody","ko":"멜로디, 선율","note":"I like this melody. (이 멜로디가 좋아요)"}]}]]};</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 :root{--main:#22a06b;--sub:#d9f5e6;--ink:#16352a}
